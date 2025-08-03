@@ -1,0 +1,226 @@
+*{padding: 0px;
+padding-left: 20px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+margin: 0px;}
+
+
+
+.img{ margin-right: 50px;
+border: 1px solid rgb(219, 213, 213);}
+
+
+ul,li{display:inline-block;
+    padding: -50px;
+text-transform: capitalize;
+    font-size: 25px;
+
+    background-color: rgb(255, 255, 255)
+
+}
+li>a{text-decoration:none ;
+color: black;}
+
+
+
+.para{color: rgb(131, 129, 129);
+    padding-top: 0px;
+    display: inline-block;
+
+
+
+}
+
+.pic{display: inline-block;
+margin-right: 50px;
+
+}
+
+
+
+h1{color:  rgba(12, 102, 27, 0.952);
+font-size: 35px;
+text-transform: capitalize;
+padding-top: 20px;}
+
+
+.para1{color: rgb(131, 129, 129);
+   
+    display: inline-block;
+
+
+ padding-top: 20px;}
+   
+.img2{display: inline-block;}
+.about{display: inline-block;}
+
+
+
+.sir11{ 
+    
+   
+    padding-top: 50px;}
+
+
+
+br{text-decoration: underline;
+text-shadow: auto 2px 5px gray;
+
+
+}
+
+
+.sir11{
+    width: 300px;
+    height: 300px;
+  border: radius 50px;
+}
+
+
+
+.ali{text-transform: uppercase;
+
+font-size: 50px;
+
+text-align: center;
+
+padding-top: -0px;
+
+margin-top: -100px;
+
+
+
+
+
+}
+
+
+
+
+.ali12{text-align: center;
+font-size: medium;
+color: rgb(172, 170, 170);
+
+
+}
+
+
+.ll123{text-align: center;
+color: rgba(65, 61, 61, 0.582);
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.ere{text-transform: capitalize;
+
+font-size: 40px;
+margin-top: 50px;
+margin-bottom: 50px;
+text-align: center;
+}
+
+.www{ 
+    display: inline-block;
+}
+
+.web{padding-left: 20px;
+}
+.dig{display: inline-block;
+    }
+.grap{display: inline-block;
+
+
+
+
+
+
+
+
+
+}
+.flu{display: inline-block;}
+.block{display: inline-block;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.core{margin-top: 20px;
+width: 200px;
+
+
+}
+
+
+.gh123{text-align: center;
+
+
+font-size: 60px;
+
+margin-bottom: 20px;
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.input{color: #eb2424;}
+
+
+
+
+
+
+
+
+.images{
+padding: -10px;}
+
+
+
+
+
+
+
+
+
+button{background-color: darkgreen;
+padding-left: 10px;
+padding-right: 10px;
+}
